@@ -1,11 +1,11 @@
 # KeruyBulma
 
-Simple fluent PHP DSL for applying Bulma classes to `fluent-html` elements.
+Simple fluent PHP DSL for applying Bulma classes to `keruy-html` elements.
 
 ## Installation
 
 ```bash
-composer require keruyphp/fluent-bulma
+composer require keruyphp/keruy-bulma
 ```
 
 ## Minimal setup
@@ -29,7 +29,7 @@ echo Html::button('Save')
 
 ## Main Bulma elements
 
-Start with a normal `fluent-html` element, then call `bulma()`.
+Start with a normal `keruy-html` element, then call `bulma()`.
 
 ### Title
 
@@ -97,6 +97,6 @@ echo Html::button('Open')
 
 ## Notes
 
-- `fluent-bulma` works on top of `fluent-html`.
+- `keruy-bulma` works on top of `keruy-html`.
 - You can still use normal `HtmlElement` methods like `class()`, `prop()`, `attrs()` and `pretty()`.
 - Many Bulma modifier methods are virtual and are converted from camelCase to kebab-case classes automatically.

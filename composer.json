@@ -1,0 +1,30 @@
+{
+  "name": "keruyphp/keruy-bulma",
+  "description": "Flexible fluent PHP DSL for Bulma.",
+  "keywords": [
+    "php",
+    "bulma",
+    "css-framework",
+    "dsl",
+    "fluent",
+    "fluent-html",
+    "html",
+    "ui"
+  ],
+  "license": "GPL-3.0",
+  "authors": [
+    {
+      "name": "KeruyPHP",
+      "email": "keruy@keruy.com.ua"
+    }
+  ],
+  "require": {
+    "php": "^8.3",
+    "keruyphp/keruy-html": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "KeruyPHP\\KeruyBulma\\": "src/"
+    }
+  }
+}

@@ -6,68 +6,71 @@ namespace KeruyPHP\KeruyBulma\Elements;
 
 use KeruyPHP\KeruyBulma\Element;
 
-/**
- * @method $this isThreeQuartersMobile()
- * @method $this isThreeQuartersTablet()
- * @method $this isThreeQuartersDesktop()
- * @method $this isThreeQuartersWidescreen()
- * @method $this isThreeQuartersFullhd()
- *
- * @method $this isTwoThirdsMobile()
- * @method $this isTwoThirdsTablet()
- * @method $this isTwoThirdsDesktop()
- * @method $this isTwoThirdsWidescreen()
- * @method $this isTwoThirdsFullhd()
- *
- * @method $this isHalfMobile()
- * @method $this isHalfTablet()
- * @method $this isHalfDesktop()
- * @method $this isHalfWidescreen()
- * @method $this isHalfFullhd()
- *
- * @method $this isOneThirdMobile()
- * @method $this isOneThirdTablet()
- * @method $this isOneThirdDesktop()
- * @method $this isOneThirdWidescreen()
- * @method $this isOneThirdFullhd()
- *
- * @method $this isOneQuarterMobile()
- * @method $this isOneQuarterTablet()
- * @method $this isOneQuarterDesktop()
- * @method $this isOneQuarterWidescreen()
- * @method $this isOneQuarterFullhd()
- *
- * @method $this isFullMobile()
- * @method $this isFullTablet()
- * @method $this isFullDesktop()
- * @method $this isFullWidescreen()
- * @method $this isFullFullhd()
- *
- * @method $this isFourFifthsMobile()
- * @method $this isFourFifthsTablet()
- * @method $this isFourFifthsDesktop()
- * @method $this isFourFifthsWidescreen()
- * @method $this isFourFifthsFullhd()
- *
- * @method $this isThreeFifthsMobile()
- * @method $this isThreeFifthsTablet()
- * @method $this isThreeFifthsDesktop()
- * @method $this isThreeFifthsWidescreen()
- * @method $this isThreeFifthsFullhd()
- *
- * @method $this isTwoFifthsMobile()
- * @method $this isTwoFifthsTablet()
- * @method $this isTwoFifthsDesktop()
- * @method $this isTwoFifthsWidescreen()
- * @method $this isTwoFifthsFullhd()
- *
- * @method $this isOneFifthMobile()
- * @method $this isOneFifthTablet()
- * @method $this isOneFifthDesktop()
- * @method $this isOneFifthWidescreen()
- * @method $this isOneFifthFullhd()
- */
 class ColumnResponsiveness extends Element
 {
+    /**
+     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param bool $offset
+     * @return ColumnResponsiveness
+     */
+    public function isDesktop(string $size, bool $offset = false): ColumnResponsiveness
+    {
+        $this->el->class('is-' . ($offset ? 'offset-' : '') . $size . '-desktop');
+        return $this;
+    }
 
+    /**
+     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param bool $offset
+     * @return ColumnResponsiveness
+     */
+    public function isFullhd(string $size, bool $offset = false): ColumnResponsiveness
+    {
+        $this->el->class('is-' . ($offset ? 'offset-' : '') . $size . '-fullhd');
+        return $this;
+    }
+
+    /**
+     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param bool $offset
+     * @return ColumnResponsiveness
+     */
+    public function isMobile(string $size, bool $offset = false): ColumnResponsiveness
+    {
+        $this->el->class('is-' . ($offset ? 'offset-' : '') . $size . '-mobile');
+        return $this;
+    }
+
+    /**
+     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param bool $offset
+     * @return ColumnResponsiveness
+     */
+    public function isTablet(string $size, bool $offset = false): ColumnResponsiveness
+    {
+        $this->el->class('is-' . ($offset ? 'offset-' : '') . $size . '-tablet');
+        return $this;
+    }
+
+    /**
+     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param bool $offset
+     * @return ColumnResponsiveness
+     */
+    public function isTouch(string $size, bool $offset = false): ColumnResponsiveness
+    {
+        $this->el->class('is-' . ($offset ? 'offset-' : '') . $size . '-touch');
+        return $this;
+    }
+
+    /**
+     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param bool $offset
+     * @return ColumnResponsiveness
+     */
+    public function isWidescreen(string $size, bool $offset = false): ColumnResponsiveness
+    {
+        $this->el->class('is-' . ($offset ? 'offset-' : '') . $size . '-widescreen');
+        return $this;
+    }
 }

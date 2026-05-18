@@ -31,6 +31,11 @@ class Column extends Element
         return new ColumnResponsiveness($this->el);
     }
 
+    public function sizes(): ColumnSizes
+    {
+        return new ColumnSizes($this->el);
+    }
+
     public function span(): ColumnSpan
     {
         return new ColumnSpan($this->el);

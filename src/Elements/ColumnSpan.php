@@ -22,5 +22,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class ColumnSpan extends Element
 {
-
 }

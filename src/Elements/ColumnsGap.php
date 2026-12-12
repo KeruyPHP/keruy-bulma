@@ -72,5 +72,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class ColumnsGap extends Element
 {
-
 }

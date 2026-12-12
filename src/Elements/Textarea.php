@@ -5,15 +5,15 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyBulma\Elements;
 
 use KeruyPHP\KeruyBulma\Element;
-use KeruyPHP\KeruyBulma\Elements\Classes\hasFixedSize;
-use KeruyPHP\KeruyBulma\Elements\Classes\isColors;
-use KeruyPHP\KeruyBulma\Elements\Classes\isSizes;
-use KeruyPHP\KeruyBulma\Elements\Classes\isStates;
+use KeruyPHP\KeruyBulma\Elements\Classes\HasFixedSize;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsColors;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsSizes;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsStates;
 
 class Textarea extends Element
 {
-    use isColors;
-    use isSizes;
-    use isStates;
-    use hasFixedSize;
+    use IsColors;
+    use IsSizes;
+    use IsStates;
+    use HasFixedSize;
 }

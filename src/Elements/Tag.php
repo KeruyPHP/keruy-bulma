@@ -5,21 +5,21 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyBulma\Elements;
 
 use KeruyPHP\KeruyBulma\Element;
-use KeruyPHP\KeruyBulma\Elements\Classes\isColors;
-use KeruyPHP\KeruyBulma\Elements\Classes\isDelete;
-use KeruyPHP\KeruyBulma\Elements\Classes\isHoverable;
-use KeruyPHP\KeruyBulma\Elements\Classes\isLarge;
-use KeruyPHP\KeruyBulma\Elements\Classes\isMedium;
-use KeruyPHP\KeruyBulma\Elements\Classes\isNormal;
-use KeruyPHP\KeruyBulma\Elements\Classes\isRounded;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsColors;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsDelete;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsHoverable;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsLarge;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsMedium;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsNormal;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsRounded;
 
 class Tag extends Element
 {
-    use isColors;
-    use isHoverable;
-    use isMedium;
-    use isLarge;
-    use isNormal;
-    use isRounded;
-    use isDelete;
+    use IsColors;
+    use IsHoverable;
+    use IsMedium;
+    use IsLarge;
+    use IsNormal;
+    use IsRounded;
+    use IsDelete;
 }

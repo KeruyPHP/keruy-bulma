@@ -15,5 +15,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class TextTransformation extends Element
 {
-
 }

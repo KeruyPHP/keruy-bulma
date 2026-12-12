@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyBulma\Elements\Helpers;
 
 use KeruyPHP\KeruyBulma\Element;
-use KeruyPHP\KeruyBulma\Elements\Classes\isActive;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsActive;
 
 /**
  * @method $this isClearfix()
@@ -21,7 +21,7 @@ use KeruyPHP\KeruyBulma\Elements\Classes\isActive;
  */
 class Helpers extends Element
 {
-    use isActive;
+    use IsActive;
 
     public function alignments(): Alignments
     {

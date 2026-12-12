@@ -5,15 +5,15 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyBulma\Elements;
 
 use KeruyPHP\KeruyBulma\Element;
-use KeruyPHP\KeruyBulma\Elements\Classes\isActive;
-use KeruyPHP\KeruyBulma\Elements\Classes\isHoverable;
-use KeruyPHP\KeruyBulma\Elements\Classes\isRight;
-use KeruyPHP\KeruyBulma\Elements\Classes\isUp;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsActive;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsHoverable;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsRight;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsUp;
 
 class Dropdown extends Element
 {
-    use isActive;
-    use isHoverable;
-    use isRight;
-    use isUp;
+    use IsActive;
+    use IsHoverable;
+    use IsRight;
+    use IsUp;
 }

@@ -12,7 +12,7 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class Paginations extends Element
 {
-    public function Pagination(): Pagination
+    public function pagination(): Pagination
     {
         $this->el->class('pagination');
         return new Pagination($this->el);

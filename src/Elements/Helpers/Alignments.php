@@ -15,7 +15,8 @@ use KeruyPHP\KeruyBulma\Element;
 class Alignments extends Element
 {
     /**
-     * @param string $class One of: desktop|desktop-only|fullhd|mobile|tablet|tablet-only|touch|widescreen|widescreen-only
+     * @param string $class One of: desktop, desktop-only, fullhd, mobile, tablet,
+     *     tablet-only, touch, widescreen, widescreen-only.
      * @return Alignments
      */
     public function hasTextCenteredResponsive(string $class = ''): static
@@ -25,7 +26,8 @@ class Alignments extends Element
     }
 
     /**
-     * @param string $class One of: desktop|desktop-only|fullhd|mobile|tablet|tablet-only|touch|widescreen|widescreen-only
+     * @param string $class One of: desktop, desktop-only, fullhd, mobile, tablet,
+     *     tablet-only, touch, widescreen, widescreen-only.
      * @return Alignments
      */
     public function hasTextJustifiedResponsive(string $class = ''): static
@@ -35,7 +37,8 @@ class Alignments extends Element
     }
 
     /**
-     * @param string $class One of: desktop|desktop-only|fullhd|mobile|tablet|tablet-only|touch|widescreen|widescreen-only
+     * @param string $class One of: desktop, desktop-only, fullhd, mobile, tablet,
+     *     tablet-only, touch, widescreen, widescreen-only.
      * @return Alignments
      */
     public function hasTextLeftResponsive(string $class = ''): static
@@ -45,7 +48,8 @@ class Alignments extends Element
     }
 
     /**
-     * @param string $class One of: desktop|desktop-only|fullhd|mobile|tablet|tablet-only|touch|widescreen|widescreen-only
+     * @param string $class One of: desktop, desktop-only, fullhd, mobile, tablet,
+     *     tablet-only, touch, widescreen, widescreen-only.
      * @return Alignments
      */
     public function hasTextRightResponsive(string $class = ''): static

@@ -20,5 +20,4 @@ class Dropdowns extends Element
         $this->el->class('dropdown');
         return new Dropdown($this->el);
     }
-
 }

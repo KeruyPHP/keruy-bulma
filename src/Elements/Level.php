@@ -11,5 +11,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class Level extends Element
 {
-
 }

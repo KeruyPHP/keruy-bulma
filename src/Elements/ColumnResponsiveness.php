@@ -9,7 +9,8 @@ use KeruyPHP\KeruyBulma\Element;
 class ColumnResponsiveness extends Element
 {
     /**
-     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param string $size One of: 1-12, four-fifths, full, half, one-fifth, one-quarter,
+     *     one-third, three-fifths, three-quarters, two-fifths, two-thirds.
      * @param bool $offset
      * @return ColumnResponsiveness
      */
@@ -20,7 +21,8 @@ class ColumnResponsiveness extends Element
     }
 
     /**
-     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param string $size One of: 1-12, four-fifths, full, half, one-fifth, one-quarter,
+     *     one-third, three-fifths, three-quarters, two-fifths, two-thirds.
      * @param bool $offset
      * @return ColumnResponsiveness
      */
@@ -31,7 +33,8 @@ class ColumnResponsiveness extends Element
     }
 
     /**
-     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param string $size One of: 1-12, four-fifths, full, half, one-fifth, one-quarter,
+     *     one-third, three-fifths, three-quarters, two-fifths, two-thirds.
      * @param bool $offset
      * @return ColumnResponsiveness
      */
@@ -42,7 +45,8 @@ class ColumnResponsiveness extends Element
     }
 
     /**
-     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param string $size One of: 1-12, four-fifths, full, half, one-fifth, one-quarter,
+     *     one-third, three-fifths, three-quarters, two-fifths, two-thirds.
      * @param bool $offset
      * @return ColumnResponsiveness
      */
@@ -53,7 +57,8 @@ class ColumnResponsiveness extends Element
     }
 
     /**
-     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param string $size One of: 1-12, four-fifths, full, half, one-fifth, one-quarter,
+     *     one-third, three-fifths, three-quarters, two-fifths, two-thirds.
      * @param bool $offset
      * @return ColumnResponsiveness
      */
@@ -64,7 +69,8 @@ class ColumnResponsiveness extends Element
     }
 
     /**
-     * @param string $size One of: 1-12 OR four-fifths|full|half|one-fifth|one-quarter|one-third|three-fifths|three-quarters|two-fifths|two-thirds
+     * @param string $size One of: 1-12, four-fifths, full, half, one-fifth, one-quarter,
+     *     one-third, three-fifths, three-quarters, two-fifths, two-thirds.
      * @param bool $offset
      * @return ColumnResponsiveness
      */

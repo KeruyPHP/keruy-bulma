@@ -17,5 +17,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class ColumnNarrow extends Element
 {
-
 }

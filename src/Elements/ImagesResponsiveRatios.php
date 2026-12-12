@@ -26,5 +26,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class ImagesResponsiveRatios extends Element
 {
-
 }

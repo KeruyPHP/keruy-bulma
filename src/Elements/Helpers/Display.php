@@ -15,7 +15,7 @@ class Display extends Element
 {
     public function hide(): Hide
     {
-        return new Hide ($this->el);
+        return new Hide($this->el);
     }
 
     public function show(): Show

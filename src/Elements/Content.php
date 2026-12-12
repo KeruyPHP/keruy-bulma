@@ -5,9 +5,9 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyBulma\Elements;
 
 use KeruyPHP\KeruyBulma\Element;
-use KeruyPHP\KeruyBulma\Elements\Classes\isSizes;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsSizes;
 
 class Content extends Element
 {
-    use isSizes;
+    use IsSizes;
 }

@@ -16,7 +16,8 @@ use KeruyPHP\KeruyBulma\Element;
 class Show extends Element
 {
     /**
-     * @param string $class One of: desktop|desktop-only|fullhd|mobile|tablet|tablet-only|touch|widescreen|widescreen-only
+     * @param string $class One of: desktop, desktop-only, fullhd, mobile, tablet,
+     *     tablet-only, touch, widescreen, widescreen-only.
      * @return Show
      */
     public function isBlockResponsive(string $class = ''): static
@@ -26,7 +27,8 @@ class Show extends Element
     }
 
     /**
-     * @param string $class One of: desktop|desktop-only|fullhd|mobile|tablet|tablet-only|touch|widescreen|widescreen-only
+     * @param string $class One of: desktop, desktop-only, fullhd, mobile, tablet,
+     *     tablet-only, touch, widescreen, widescreen-only.
      * @return Show
      */
     public function isFlexResponsive(string $class = ''): static
@@ -36,7 +38,8 @@ class Show extends Element
     }
 
     /**
-     * @param string $class One of: desktop|desktop-only|fullhd|mobile|tablet|tablet-only|touch|widescreen|widescreen-only
+     * @param string $class One of: desktop, desktop-only, fullhd, mobile, tablet,
+     *     tablet-only, touch, widescreen, widescreen-only.
      * @return Show
      */
     public function isInlineBlockResponsive(string $class = ''): static
@@ -46,7 +49,8 @@ class Show extends Element
     }
 
     /**
-     * @param string $class One of: desktop|desktop-only|fullhd|mobile|tablet|tablet-only|touch|widescreen|widescreen-only
+     * @param string $class One of: desktop, desktop-only, fullhd, mobile, tablet,
+     *     tablet-only, touch, widescreen, widescreen-only.
      * @return Show
      */
     public function isInlineFlexResponsive(string $class = ''): static
@@ -56,7 +60,8 @@ class Show extends Element
     }
 
     /**
-     * @param string $class One of: desktop|desktop-only|fullhd|mobile|tablet|tablet-only|touch|widescreen|widescreen-only
+     * @param string $class One of: desktop, desktop-only, fullhd, mobile, tablet,
+     *     tablet-only, touch, widescreen, widescreen-only.
      * @return Show
      */
     public function isInlineResponsive(string $class = ''): static
@@ -64,5 +69,4 @@ class Show extends Element
         $this->el->class('is-inline-' . $class);
         return $this;
     }
-
 }

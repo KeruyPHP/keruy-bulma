@@ -23,7 +23,8 @@ use KeruyPHP\KeruyBulma\Element;
 class HasTextColor extends Element
 {
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasTextColor
      */
     public function hasTextBlack(string $shade = ''): static
@@ -32,7 +33,8 @@ class HasTextColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasTextColor
      */
     public function hasTextDanger(string $shade = ''): static
@@ -41,7 +43,8 @@ class HasTextColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasTextColor
      */
     public function hasTextDark(string $shade = ''): static
@@ -50,7 +53,8 @@ class HasTextColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasTextColor
      */
     public function hasTextInfo(string $shade = ''): static
@@ -59,7 +63,8 @@ class HasTextColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasTextColor
      */
     public function hasTextLight(string $shade = ''): static
@@ -68,7 +73,8 @@ class HasTextColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasTextColor
      */
     public function hasTextLink(string $shade = ''): static
@@ -77,7 +83,8 @@ class HasTextColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasTextColor
      */
     public function hasTextPrimary(string $shade = ''): static
@@ -86,7 +93,8 @@ class HasTextColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasTextColor
      */
     public function hasTextSuccess(string $shade = ''): static
@@ -95,7 +103,8 @@ class HasTextColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasTextColor
      */
     public function hasTextText(string $shade = ''): static
@@ -104,7 +113,8 @@ class HasTextColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasTextColor
      */
     public function hasTextWarning(string $shade = ''): static
@@ -113,7 +123,8 @@ class HasTextColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert whith step 5
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix in steps of 5.
      * @return HasTextColor
      */
     public function hasTextWhite(string $shade = ''): static

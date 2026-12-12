@@ -20,5 +20,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class ColumnProportions extends Element
 {
-
 }

@@ -31,5 +31,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class ColumnOffset extends Element
 {
-
 }

@@ -19,5 +19,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class GridColumnGap extends Element
 {
-
 }

@@ -23,7 +23,8 @@ use KeruyPHP\KeruyBulma\Element;
 class HasBackgroundColor extends Element
 {
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasBackgroundColor
      */
     public function hasBackgroundBlack(string $shade = ''): static
@@ -32,7 +33,8 @@ class HasBackgroundColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasBackgroundColor
      */
     public function hasBackgroundDanger(string $shade = ''): static
@@ -41,7 +43,8 @@ class HasBackgroundColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasBackgroundColor
      */
     public function hasBackgroundDark(string $shade = ''): static
@@ -50,7 +53,8 @@ class HasBackgroundColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasBackgroundColor
      */
     public function hasBackgroundInfo(string $shade = ''): static
@@ -59,7 +63,8 @@ class HasBackgroundColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasBackgroundColor
      */
     public function hasBackgroundLight(string $shade = ''): static
@@ -68,7 +73,8 @@ class HasBackgroundColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasBackgroundColor
      */
     public function hasBackgroundLink(string $shade = ''): static
@@ -77,7 +83,8 @@ class HasBackgroundColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasBackgroundColor
      */
     public function hasBackgroundPrimary(string $shade = ''): static
@@ -86,7 +93,8 @@ class HasBackgroundColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasBackgroundColor
      */
     public function hasBackgroundSuccess(string $shade = ''): static
@@ -95,7 +103,8 @@ class HasBackgroundColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasBackgroundColor
      */
     public function hasBackgroundText(string $shade = ''): static
@@ -104,7 +113,8 @@ class HasBackgroundColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasBackgroundColor
      */
     public function hasBackgroundWarning(string $shade = ''): static
@@ -113,7 +123,8 @@ class HasBackgroundColor extends Element
     }
 
     /**
-     * @param string $shade One of: invert|on-scheme|light|light-invert|dark|dark-invert|soft|soft-invert|bold|bold-invert Or 00-100|00-100-invert
+     * @param string $shade One of: invert, on-scheme, light, light-invert, dark, dark-invert,
+     *     soft, soft-invert, bold, bold-invert, or 00-100 with an optional -invert suffix.
      * @return HasBackgroundColor
      */
     public function hasBackgroundWhite(string $shade = ''): static

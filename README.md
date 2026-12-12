@@ -2,10 +2,16 @@
 
 Simple fluent PHP DSL for applying Bulma classes to `keruy-html` elements.
 
+## Version 2.0.0
+
+KeruyBulma 2.0.0 changes the license from GPL-3.0 to [MIT](LICENSE) and requires PHP 8.3 or later and KeruyHtml 2.x.
+
+If you import traits directly from `KeruyPHP\KeruyBulma\Elements\Classes`, update their names to PascalCase (for example, `isRounded` becomes `IsRounded`).
+
 ## Installation
 
 ```bash
-composer require keruyphp/keruy-bulma
+composer require "keruyphp/keruy-bulma:^2.0"
 ```
 
 ## Minimal setup

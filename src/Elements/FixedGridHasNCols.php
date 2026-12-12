@@ -100,5 +100,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class FixedGridHasNCols extends Element
 {
-
 }

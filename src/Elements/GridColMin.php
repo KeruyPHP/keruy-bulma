@@ -42,5 +42,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class GridColMin extends Element
 {
-
 }

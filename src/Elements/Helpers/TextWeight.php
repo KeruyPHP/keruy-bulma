@@ -16,5 +16,4 @@ use KeruyPHP\KeruyBulma\Element;
  */
 class TextWeight extends Element
 {
-
 }

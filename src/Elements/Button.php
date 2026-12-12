@@ -5,29 +5,29 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyBulma\Elements;
 
 use KeruyPHP\KeruyBulma\Element;
-use KeruyPHP\KeruyBulma\Elements\Classes\isActive;
-use KeruyPHP\KeruyBulma\Elements\Classes\isAlignment;
-use KeruyPHP\KeruyBulma\Elements\Classes\isColors;
-use KeruyPHP\KeruyBulma\Elements\Classes\isDisabled;
-use KeruyPHP\KeruyBulma\Elements\Classes\isFullwidth;
-use KeruyPHP\KeruyBulma\Elements\Classes\isResponsive;
-use KeruyPHP\KeruyBulma\Elements\Classes\isSelected;
-use KeruyPHP\KeruyBulma\Elements\Classes\isSizes;
-use KeruyPHP\KeruyBulma\Elements\Classes\isStates;
-use KeruyPHP\KeruyBulma\Elements\Classes\isStatic;
-use KeruyPHP\KeruyBulma\Elements\Classes\isStyles;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsActive;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsAlignment;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsColors;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsDisabled;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsFullwidth;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsResponsive;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsSelected;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsSizes;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsStates;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsStatic;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsStyles;
 
 class Button extends Element
 {
-    use isColors;
-    use isSizes;
-    use isAlignment;
-    use isFullwidth;
-    use isResponsive;
-    use isStates;
-    use isStatic;
-    use isActive;
-    use isStyles;
-    use isDisabled;
-    use isSelected;
+    use IsColors;
+    use IsSizes;
+    use IsAlignment;
+    use IsFullwidth;
+    use IsResponsive;
+    use IsStates;
+    use IsStatic;
+    use IsActive;
+    use IsStyles;
+    use IsDisabled;
+    use IsSelected;
 }

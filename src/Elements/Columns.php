@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyBulma\Elements;
 
 use KeruyPHP\KeruyBulma\Element;
-use KeruyPHP\KeruyBulma\Elements\Classes\isCentered;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsCentered;
 
 /**
  * @method $this isMobile()
@@ -16,7 +16,7 @@ use KeruyPHP\KeruyBulma\Elements\Classes\isCentered;
  */
 class Columns extends Element
 {
-    use isCentered;
+    use IsCentered;
 
     public function gap(): ColumnsGap
     {

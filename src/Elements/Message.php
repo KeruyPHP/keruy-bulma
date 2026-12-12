@@ -5,15 +5,15 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyBulma\Elements;
 
 use KeruyPHP\KeruyBulma\Element;
-use KeruyPHP\KeruyBulma\Elements\Classes\isColors;
-use KeruyPHP\KeruyBulma\Elements\Classes\isLarge;
-use KeruyPHP\KeruyBulma\Elements\Classes\isMedium;
-use KeruyPHP\KeruyBulma\Elements\Classes\isSmall;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsColors;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsLarge;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsMedium;
+use KeruyPHP\KeruyBulma\Elements\Classes\IsSmall;
 
 class Message extends Element
 {
-    use isColors;
-    use isLarge;
-    use isMedium;
-    use isSmall;
+    use IsColors;
+    use IsLarge;
+    use IsMedium;
+    use IsSmall;
 }
